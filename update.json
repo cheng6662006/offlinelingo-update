@@ -1,9 +1,9 @@
 {
   "versionCode": 39,
   "versionName": "0.4.2",
-  "apkUrl": "",
+  "apkUrl": "https://aka.doubaocdn.com/s/xkoR47lh9r",
   "storeUrl": "https://play.google.com/store/apps/details?id=com.offlinelingo.mx",
-  "notes": "",
-  "sha256": "",
+  "notes": "1. 应用名称更新为美洲离线通；2. 首页隐藏调试与资源信息，一键检测仅展示错误和问题；3. 设置新增版本更新，联网时首页提示更新；4. 提升 Android 兼容性。",
+  "sha256": "5f3dfc5ee02b3c3c2e5ff2314a84450579b7c4883e0fec76b07516b9820cafdb",
   "minVersionCode": 0
 }
