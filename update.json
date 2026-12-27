@@ -1,9 +1,9 @@
 {
-  "versionCode": 42,
-  "versionName": "0.4.5",
-  "apkUrl": "https://aka.doubaocdn.com/s/XLU75cYU5r",
+  "versionCode": 43,
+  "versionName": "0.4.6",
+  "apkUrl": "https://aka.doubaocdn.com/s/WfRZA26Ivu",
   "storeUrl": "https://play.google.com/store/apps/details?id=com.offlinelingo.mx",
-  "notes": "1. 语音模型下载源切换至全球加速 CDN（HuggingFace），墨西哥网络下测速明显提升；2. 支持大文件多连接分段并行下载、断点续传与自动重试；3. 后台继续下载，通知栏显示总进度；4. 首次核心包约 380MB，下载完成后自动校验并释放；5. 西语/葡语高精度增强包保持可选。",
-  "sha256": "6026475d663e966949fdd4f380c455c0f3fe23be30ff2efd9e8233216c0f40f2",
+  "notes": "1. 修复翻译模型下载被强制 Wi-Fi 卡住的问题，现在 4G/5G 移动网络也会正常下载；2. 一键检测增加步骤进度与完成提示（Toast + 结果弹窗），不再无反馈；3. 翻译等待时间缩短，失败提示更明确；4. 自动对话启动时后台自动补齐当前语言对翻译模型。",
+  "sha256": "62becbface9806353efae9e996f0d92f51caf8ee0959a1d13be73ebb47cb4823",
   "minVersionCode": 0
 }
