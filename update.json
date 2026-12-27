@@ -1,8 +1,9 @@
 {
   "versionCode": 51,
   "versionName": "0.6.0",
-  "apkUrl": "https://aka.doubaocdn.com/s/i6uKMUiflN",
+  "apkUrl": "https://github.com/cheng6662006/offlinelingo-update/releases/latest/download/OfflineLingo-latest.apk",
   "apkUrls": [
+    "https://github.com/cheng6662006/offlinelingo-update/releases/latest/download/OfflineLingo-latest.apk",
     "https://aka.doubaocdn.com/s/i6uKMUiflN"
   ],
   "storeUrl": "https://play.google.com/store/apps/details?id=com.offlinelingo.mx",
