@@ -1,9 +1,12 @@
 {
-  "versionCode": 46,
-  "versionName": "0.4.9",
-  "apkUrl": "https://aka.doubaocdn.com/s/vh0Lx7Uz05",
+  "versionCode": 49,
+  "versionName": "0.5.2",
+  "apkUrl": "https://aka.doubaocdn.com/s/uYVgUmJLd2",
+  "apkUrls": [
+    "https://aka.doubaocdn.com/s/uYVgUmJLd2"
+  ],
   "storeUrl": "https://play.google.com/store/apps/details?id=com.offlinelingo.mx",
-  "notes": "1. 一键检测会检查中文/西语/英语/葡语四种离线朗读音色，缺少任意一种都明确列为未通过问题；2. 检测结果关闭后自动弹出缺失语音包安装引导，列出缺失语种和安装步骤；3. 从系统安装页返回后自动复查并提示是否安装成功；4. 设置→朗读音色缺音色时同样可直接进入安装引导。",
-  "sha256": "f53e9864f24f72d2d9238820d9ca6ea0870a78f0cb63c9877dbb5a538f73bfb5",
+  "notes": "1. 一键检测：高精度增强模型（含西语/葡语 Whisper）检测到缺失时自动下载，无需再手动确认；16 项检测与翻译模型 6 个方向按条数逐项显示，上一项显示“完成 ✓”后再进行下一项；\n2. 朗读音色：缺少英语/西语/葡语语音时，一键检测优先弹窗列出缺失语言并跳转系统语音包安装页；\n3. 设置 → 内置离线音色包：英语、西班牙语、葡萄牙语可自行选择下载/试听/删除内置离线音色，不随安装包打包；修复西语/葡语有译文无语音、葡语音量过低问题；\n4. 设置 → 中文区域语音包：新增“湖北语音包（含广水）”，广水语音包合并进湖北语音包，不再单设广水入口；支持在线下载（约 975MB，断点续传）、启用、关闭、删除，保留本地 ZIP 导入。",
+  "sha256": "0b8acb016b9444c2ea41ff7514536c7545101676ff2d0f9e990532b04c1ec4a7",
   "minVersionCode": 0
 }
