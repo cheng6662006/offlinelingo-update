@@ -1,9 +1,9 @@
 {
-  "versionCode": 43,
-  "versionName": "0.4.6",
-  "apkUrl": "https://aka.doubaocdn.com/s/WfRZA26Ivu",
+  "versionCode": 44,
+  "versionName": "0.4.7",
+  "apkUrl": "https://aka.doubaocdn.com/s/Uo1TcG51rS",
   "storeUrl": "https://play.google.com/store/apps/details?id=com.offlinelingo.mx",
-  "notes": "1. 修复翻译模型下载被强制 Wi-Fi 卡住的问题，现在 4G/5G 移动网络也会正常下载；2. 一键检测增加步骤进度与完成提示（Toast + 结果弹窗），不再无反馈；3. 翻译等待时间缩短，失败提示更明确；4. 自动对话启动时后台自动补齐当前语言对翻译模型。",
-  "sha256": "62becbface9806353efae9e996f0d92f51caf8ee0959a1d13be73ebb47cb4823",
+  "notes": "1. 一键检测只准备当前所选语言对（如中文↔西班牙语）的翻译模型，不再被其他语种（如葡语）下载卡住；2. 去掉容易误解的“需联网”字样；3. 单个翻译模型下载增加 35 秒超时与重试，不再无限等待；4. 其他语言对切换后再按需准备。",
+  "sha256": "e12cee2639c40c1daa76c8cb7386ad8d04be9791ddad5fa7f3580cfa160fcbfa",
   "minVersionCode": 0
 }
