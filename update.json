@@ -1,9 +1,9 @@
 {
-  "versionCode": 44,
-  "versionName": "0.4.7",
-  "apkUrl": "https://aka.doubaocdn.com/s/Uo1TcG51rS",
+  "versionCode": 45,
+  "versionName": "0.4.8",
+  "apkUrl": "https://aka.doubaocdn.com/s/51OzTN3gvI",
   "storeUrl": "https://play.google.com/store/apps/details?id=com.offlinelingo.mx",
-  "notes": "1. 一键检测只准备当前所选语言对（如中文↔西班牙语）的翻译模型，不再被其他语种（如葡语）下载卡住；2. 去掉容易误解的“需联网”字样；3. 单个翻译模型下载增加 35 秒超时与重试，不再无限等待；4. 其他语言对切换后再按需准备。",
-  "sha256": "e12cee2639c40c1daa76c8cb7386ad8d04be9791ddad5fa7f3580cfa160fcbfa",
+  "notes": "1. 修复葡语/其他语种译文无朗读时无提示的问题：缺少系统离线音色会弹窗引导安装语音包；2. 增强系统 TTS 兼容：音色列表为空时尝试系统默认语言音色朗读；3. 朗读启动失败会明确提示并停止本轮自动对话。",
+  "sha256": "5069eeacc0b3f025559c9ee5d77f8544c7e90e026a812a3ec488b5ced14cf609",
   "minVersionCode": 0
 }
