@@ -1,9 +1,9 @@
 {
-  "versionCode": 40,
-  "versionName": "0.4.3",
-  "apkUrl": "https://aka.doubaocdn.com/s/kqaW9nI34I",
+  "versionCode": 41,
+  "versionName": "0.4.4",
+  "apkUrl": "https://aka.doubaocdn.com/s/HcOPTHi8VU",
   "storeUrl": "https://play.google.com/store/apps/details?id=com.offlinelingo.mx",
-  "notes": "1. 下载语音包只显示进度，不显示语言包名称；2. 下载增加断点续传和自动重试，修复网络超时失败；3. 首次安装默认下载约 320MB 核心包，西语/葡语高精度增强包改为可选，减小首装体积。",
-  "sha256": "2194cb2d977ec3fa70822fe2e86f3042fa2ca319456a64cc666368377c46b4cb",
+  "notes": "1. 前台下载服务：离开应用或切后台后继续下载；2. 大文件多连接分段下载，提升下载速度；3. 每个分段独立断点续传+自动重试，减少中断；4. 通知栏显示下载进度。",
+  "sha256": "9fd85df9895471efc0826625681bdd19d2714efd6672afead10dc400120fb28e",
   "minVersionCode": 0
 }
