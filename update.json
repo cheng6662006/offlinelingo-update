@@ -1,13 +1,12 @@
 {
-  "versionCode": 51,
-  "versionName": "0.6.0",
-  "apkUrl": "https://github.com/cheng6662006/offlinelingo-update/releases/latest/download/OfflineLingo-latest.apk",
+  "versionCode": 52,
+  "versionName": "0.6.1",
+  "apkUrl": "https://aka.doubaocdn.com/s/lZMXfSHXu9",
   "apkUrls": [
-    "https://github.com/cheng6662006/offlinelingo-update/releases/latest/download/OfflineLingo-latest.apk",
-    "https://aka.doubaocdn.com/s/i6uKMUiflN"
+    "https://aka.doubaocdn.com/s/lZMXfSHXu9"
   ],
   "storeUrl": "https://play.google.com/store/apps/details?id=com.offlinelingo.mx",
-  "notes": "V0.6.0 离线核心竞争力与四语体验优化：\n1. 四语核心定位：中文、English、Español、Português 均为核心语言，首页、首次引导与出国准备中心统一呈现；\n2. 首页新增「离线就绪面板」：实时显示有网/无网状态、四语识别与朗读就绪数、离线翻译准备状态、内置应急短句数量及最近飞行自检结果；\n3. 新增「出国准备中心」一级入口：按目的地（墨西哥/美国/巴西/西班牙/葡萄牙）与用途（旅行/商务/仓储物流/探亲生活）生成本地离线准备清单，支持一键检测准备、应急短句与飞行模式自检；\n4. 离线应急短句扩展至 42 条四语短句，覆盖机场、海关、地铁、旅游、社交、求助、日常、仓库、安全，可按场景筛选，不依赖网络、模型或语音包；\n5. 离线翻译准备状态本地持久化，重启后仍显示上次准备结果；\n6. 版本更新下载优化：24 路并行分段与断点续传重试，按版本隔离缓存并自动清理历史旧缓存，更新弹窗显示百分比、已下载/总大小与实时速度。",
-  "sha256": "074191a87fa800eadbe526282c1318c97ac2efa481716a21d037c72e7d439262",
+  "notes": "V0.6.1 拍照翻译与首页精简优化：\n1. 修复拍照翻译：短标签、票据行等模糊拉丁文字优先保持中文、English、Español、Português 四语核心路由，不再误判为法语等小语种导致整图失败；\n2. 离线缺少小语种模型时保留识别原文并给出明确提示，不再出现拍照翻译无反应；\n3. 首页精简：移除离线状态卡片、应急短句入口和出国准备中心入口，保留核心翻译界面与四语核心能力；\n4. 同步包含更新下载多源回退、自适应分段与断点续传优化。",
+  "sha256": "9af7495903cdf5de69440f8909ad49ad40585defc343a7df8b4700cee8f11d04",
   "minVersionCode": 0
 }
